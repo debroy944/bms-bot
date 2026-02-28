@@ -1,0 +1,7 @@
+*.txt
+!requirements.txt
+*.log
+snap_*.txt
+__pycache__/
+*.pyc
+.env
